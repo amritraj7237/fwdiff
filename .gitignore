@@ -1,0 +1,9 @@
+.env
+*.sqlite3
+*.db-journal
+.venv/
+*.db
+*.exe
+/fwdiff
+# private notes, not part of the project
+EMAIL.md
